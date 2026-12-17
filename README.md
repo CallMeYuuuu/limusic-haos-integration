@@ -4,6 +4,8 @@
 
 > **Unofficial.** This is a community project. It is not made, endorsed or supported by the Limusic developers. "Limusic" is the name of their app; its name and icon are used here only to say what this integration works with.
 
+[**Official LiMusic Repository**](https://github.com/SimoHypers/limusic)
+
 A Home Assistant custom integration (installable with HACS) that joins your Limusic device-link group as one more device. You see what is playing and can control playback from Home Assistant.
 
 ## What you get
