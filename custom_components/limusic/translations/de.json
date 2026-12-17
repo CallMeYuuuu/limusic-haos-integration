@@ -1,0 +1,47 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Limusic-Gruppe beitreten",
+        "description": "Öffne Limusic auf einem Gerät, das schon in der Gruppe ist, tippe unter Settings › Devices auf **Link another device** und gib den Code hier ein. Der Code gilt nur etwa zwei Minuten.",
+        "data": {
+          "code": "Kopplungscode",
+          "server": "Server (optional)"
+        },
+        "data_description": {
+          "code": "Der Code, oder CODE@Host, wenn die Gruppe einen eigenen Server nutzt.",
+          "server": "Leer lassen, um den Server aus dem Code zu nehmen. Beispiele: sync.example.com oder ws://10.0.0.5:8080"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Der Gruppe erneut beitreten",
+        "description": "Die Gruppe wurde getrennt oder ihre Verknüpfung ist nicht mehr gültig. Erzeuge in Limusic mit **Link another device** einen neuen Code und gib ihn hier ein.",
+        "data": {
+          "code": "Kopplungscode"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Der Server ist nicht erreichbar. Prüfe die Adresse und ob Home Assistant ihn erreicht.",
+      "invalid_code": "Der Code ist falsch oder abgelaufen. Erzeuge einen neuen.",
+      "invalid_server": "Diese Serveradresse ist ungültig.",
+      "unknown": "Unerwarteter Fehler."
+    },
+    "abort": {
+      "already_configured": "Diese Gruppe ist bereits eingerichtet.",
+      "reauth_successful": "Der Gruppe wurde erneut beigetreten."
+    }
+  },
+  "entity": {
+    "select": {
+      "playback_device": {
+        "name": "Wiedergabegerät"
+      }
+    },
+    "sensor": {
+      "active_device": {
+        "name": "Aktives Gerät"
+      }
+    }
+  }
+}

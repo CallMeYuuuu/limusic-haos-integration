@@ -1,0 +1,47 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Join a Limusic group",
+        "description": "Open Limusic on a device that is already in the group, press **Link another device** (Settings › Devices) and type the code here. The code only lives for about two minutes.",
+        "data": {
+          "code": "Pairing code",
+          "server": "Server (optional)"
+        },
+        "data_description": {
+          "code": "The code, or CODE@host if the group uses a server of its own.",
+          "server": "Leave empty for the code's own server. Examples: sync.example.com or ws://10.0.0.5:8080"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Join the group again",
+        "description": "The group was unlinked or its link is no longer valid. Press **Link another device** in Limusic and type the new code here.",
+        "data": {
+          "code": "Pairing code"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Couldn't reach the server. Check the address and that Home Assistant can reach it.",
+      "invalid_code": "That code is wrong or expired. Create a new one.",
+      "invalid_server": "That server address is not valid.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This group is already set up.",
+      "reauth_successful": "Joined the group again."
+    }
+  },
+  "entity": {
+    "select": {
+      "playback_device": {
+        "name": "Playback device"
+      }
+    },
+    "sensor": {
+      "active_device": {
+        "name": "Active device"
+      }
+    }
+  }
+}

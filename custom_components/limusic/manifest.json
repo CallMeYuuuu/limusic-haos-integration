@@ -1,0 +1,12 @@
+{
+  "domain": "limusic",
+  "name": "Limusic",
+  "codeowners": ["@CallMeYuuuu"],
+  "config_flow": true,
+  "documentation": "https://github.com/CallMeYuuuu/limusic-haos-integration",
+  "integration_type": "service",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/CallMeYuuuu/limusic-haos-integration/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
