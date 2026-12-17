@@ -36,23 +36,6 @@ Without HACS: copy the folder `custom_components/limusic` to `config/custom_comp
 
 If the group is unlinked, Home Assistant asks for a new code (repair notice).
 
-## Limits
-
-- A group holds at most 8 devices, and Home Assistant counts as one.
-- The protocol has no album name.
-- Local files of a device appear with title and artist but without a cover.
-- Search, browsing and sending tracks to the group (`play_media`) are not available yet.
-- After you set the volume from Home Assistant, that value is shown. A change made on the device itself only arrives if that device reports it to the group.
-
-## Development
-
-```
-pip install aiohttp pytest pytest-asyncio ruff
-pytest
-```
-
-The tests run against a fake relay and do not need Home Assistant. The protocol is defined in `crates/listen-protocol` of the Limusic repository.
-
 ## License
 
 GPL-3.0, see [LICENSE](LICENSE). Changes and works based on this code must stay open under the GPL-3.0 as well.
