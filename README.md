@@ -50,3 +50,7 @@ pytest
 ```
 
 Die Tests laufen gegen einen Fake-Relay und brauchen kein Home Assistant. Das Protokoll steht in `crates/listen-protocol` des Limusic-Repos.
+
+## Lizenz
+
+GPL-3.0, siehe [LICENSE](LICENSE). Änderungen und darauf aufbauende Versionen müssen ebenfalls unter der GPL-3.0 offen bleiben.
